@@ -6,13 +6,13 @@ Zaproom is a real-time anonymous chat application built with Firebase. Users can
 
 ## Features
 
-- 🏠 **Homepage (/)**: Create new rooms or join existing ones
-- 💬 **Real-time Chat**: Instant messaging with Firebase Realtime Database
-- 👤 **Anonymous Identity**: Auto-generated nicknames for each room
-- ⏰ **Disappearing Messages**: Messages auto-delete after 24 hours
-- 👥 **Presence Tracking**: See who's currently online
-- 📱 **Responsive Design**: Works on desktop and mobile
-- 🔗 **Easy Sharing**: Copy room ID to clipboard
+-  **Homepage (/)**: Create new rooms or join existing ones
+-  **Real-time Chat**: Instant messaging with Firebase Realtime Database
+-  **Anonymous Identity**: Auto-generated nicknames for each room
+-  **Disappearing Messages**: Messages auto-delete after 24 hours
+-  **Presence Tracking**: See who's currently online
+-  **Responsive Design**: Works on desktop and mobile
+-  **Easy Sharing**: Copy room ID to clipboard
 
 ## Setup Instructions
 
