@@ -1,0 +1,43 @@
+ {
+    "rules": {
+        "rooms": {
+            "$roomId": {
+                ".read": true,
+                ".write": true,
+                "messages": {
+                    ".read": true,
+                    ".write": true,
+                    ".indexOn": "timestamp",
+                    "$messageId": {
+                        ".validate": "newData.hasChildren(['text', 'timestamp', 'clientId', 'nickname']) && newData.child('text').val().length <= 20000",
+                        "reactions": {
+                            ".read": true,
+                            ".write": true,
+                            "$emoji": {
+                                ".read": true,
+                                ".write": true,
+                                "$userId": {
+                                    ".validate": "newData.hasChildren(['nickname', 'timestamp'])"
+                                }
+                            }
+                        }
+                    }
+                },
+                "pinned": {
+                    ".read": true,
+                    ".write": true,
+                    "$messageId": {
+                        ".validate": "newData.hasChildren(['text', 'timestamp', 'clientId', 'nickname', 'pinnedAt', 'pinnedBy'])"
+                    }
+                },
+                "presence": {
+                    ".read": true,
+                    ".write": true,
+                    "$clientId": {
+                        ".validate": "newData.hasChildren(['nickname', 'joinedAt'])"
+                    }
+                }
+            }
+        }
+    }
+}

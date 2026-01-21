@@ -1,0 +1,19 @@
+{
+    "hosting": {
+        "public": "public",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ],
+        "rewrites": [
+            {
+                "source": "/r/**",
+                "destination": "/r/index.html"
+            }
+        ]
+    },
+    "database": {
+        "rules": "database_rules.json"
+    }
+}

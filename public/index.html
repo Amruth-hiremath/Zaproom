@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaproom - Anonymous Chat Rooms</title>
+    <link rel="stylesheet" href="style.css?v=1.3">
+</head>
+
+<body>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" title="Toggle dark/light theme">🌙</button>
+
+    <div class="container">
+        <header class="hero">
+            <h1 class="logo">⚡ Zaproom</h1>
+            <p class="tagline">Anonymous chat rooms that disappear</p>
+            <p class="description">
+                Create temporary chat rooms with complete anonymity.
+                Messages vanish after 24 hours. No registration required.
+            </p>
+        </header>
+
+        <main class="actions">
+            <div class="action-card">
+                <h2>Create New Room</h2>
+                <p>Start a new anonymous chat room instantly</p>
+                <form id="createRoomForm">
+                    <input type="text" id="roomNameInput" placeholder="Room name (optional)" maxlength="30"
+                        class="room-name-input">
+                    <button type="submit" class="primary-btn">
+                        Create Room
+                    </button>
+                </form>
+            </div>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <div class="action-card">
+                <h2>Join Existing Room</h2>
+                <p>Enter a room ID to join an ongoing conversation</p>
+                <form id="joinRoomForm">
+                    <input type="text" id="roomIdInput" placeholder="Enter room ID (e.g., A1B2C3)" maxlength="6"
+                        pattern="[A-Za-z0-9]{6}" required>
+                    <button type="submit" class="secondary-btn">
+                        Join Room
+                    </button>
+                </form>
+            </div>
+        </main>
+
+        <footer class="features">
+            <h2 class="features-title">✨ Powerful Features</h2>
+
+            <!-- Core Features -->
+            <div class="features-grid">
+                <div class="feature-card core">
+                    <span class="icon">🕐</span>
+                    <h3>24-Hour Message Expiry</h3>
+                    <p>All messages automatically disappear after 24 hours for complete privacy</p>
+                </div>
+                <div class="feature-card core">
+                    <span class="icon">👤</span>
+                    <h3>Complete Anonymity</h3>
+                    <p>No registration, no tracking. Auto-generated anonymous nicknames</p>
+                </div>
+                <div class="feature-card core">
+                    <span class="icon">⚡</span>
+                    <h3>Real-time Messaging</h3>
+                    <p>Instant message delivery with live typing indicators and presence tracking</p>
+                </div>
+            </div>
+
+            <!-- Advanced Features -->
+            <div class="features-grid advanced">
+                <div class="feature-card">
+                    <span class="icon">💬</span>
+                    <h3>Rich Text Formatting</h3>
+                    <p><strong>**Bold**</strong>, <em>*Italic*</em>, <code>`Code`</code> - Express yourself with style
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">💻</span>
+                    <h3>Code Block Support</h3>
+                    <p>Share code with syntax highlighting and one-click copy functionality</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">😊</span>
+                    <h3>Message Reactions</h3>
+                    <p>React to messages with 6 emojis: 👍 ❤️ 😂 😮 😢 🔥</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📌</span>
+                    <h3>Pinned Messages</h3>
+                    <p>Room creators can pin important messages to the top</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">🌙</span>
+                    <h3>Dark/Light Theme</h3>
+                    <p>Switch between elegant dark and light themes with smooth transitions</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">👥</span>
+                    <h3>Live Presence Tracking</h3>
+                    <p>See who's online in real-time with connection status indicators</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📱</span>
+                    <h3>Responsive Design</h3>
+                    <p>Perfect experience on desktop, tablet, and mobile devices</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">🔄</span>
+                    <h3>Auto-resizing Input</h3>
+                    <p>Smart textarea that grows as you type longer messages</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📝</span>
+                    <h3>Extended Message Length</h3>
+                    <p>Send up to 20,000 characters - perfect for sharing detailed content</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">⚙️</span>
+                    <h3>Formatting Help</h3>
+                    <p>Hover over the format button for instant formatting guidance</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">🏠</span>
+                    <h3>Room Management</h3>
+                    <p>Custom room naming, easy sharing, and creator privileges</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">🚀</span>
+                    <h3>High Performance</h3>
+                    <p>Optimized Firebase backend with indexed queries for lightning-fast performance</p>
+                </div>
+            </div>
+
+            <!-- Usage Stats -->
+            <div class="features-stats">
+                <div class="stat">
+                    <span class="stat-number">24h</span>
+                    <span class="stat-label">Message Lifespan</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">20K</span>
+                    <span class="stat-label">Max Characters</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Reaction Emojis</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Messages Per Room</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+    <!-- App Scripts -->
+    <script src="js/firebase-init.js?v=1.14"></script>
+    <script src="js/app.js?v=1.14"></script>
+</body>
+
+</html>
